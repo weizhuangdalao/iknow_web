@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // 调试时留下的临时构建目录（非源码，内容与 .next 相同）
+    ".next-devtest/**",
   ]),
 ]);
 

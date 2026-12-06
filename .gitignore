@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+.workbuddy
+# 调试时留下的临时构建目录
+/.next-devtest/
